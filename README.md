@@ -1,3 +1,7 @@
+<p align="center">
+  <img src=".github/banner.svg" alt="Alertau: Gestión de incidencias y emergencias en campus universitario" width="100%">
+</p>
+
 # AlertaU - Panel Web (Flask)
 
 Aplicacion **web responsable** para el personal autorizado del campus, parte del
@@ -73,3 +77,9 @@ configuracion de variables de entorno (las mismas de `.env.example`).
    `DB_PORT`, `DB_SSL`, `SECRET_KEY`.
    - Railway (MySQL interno): `DB_SSL=false`
 4. Start command: `gunicorn app:app --bind 0.0.0.0:$PORT`
+
+---
+
+<p align="center">
+  <sub>Hecho por <a href="https://github.com/jomaguevco">José Mariano Guevara</a> · Chiclayo, Perú</sub>
+</p>
